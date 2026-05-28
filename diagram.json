@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-esp32-devkit-v1",
+      "id": "esp",
+      "top": 4.7,
+      "left": 4.6,
+      "attrs": { "builder": "esp-idf" }
+    },
+    { "type": "wokwi-keypad-4x4", "id": "keypad", "top": 0, "left": 0, "attrs": {} }
+  ],
+  "connections": [
+    [ "esp:TX0", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX0", "$serialMonitor:TX", "", [] ],
+    [ "keypad:R1", "esp:18", "", [] ],
+    [ "keypad:R2", "esp:19", "", [] ],
+    [ "keypad:R3", "esp:21", "", [] ],
+    [ "keypad:R4", "esp:22", "", [] ],
+    [ "keypad:C1", "esp:23", "", [] ],
+    [ "keypad:C2", "esp:5", "", [] ],
+    [ "keypad:C3", "esp:17", "", [] ],
+    [ "keypad:C4", "esp:16", "", [] ]
+  ],
+  "dependencies": {}
+}
